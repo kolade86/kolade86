@@ -27,7 +27,7 @@ Cloud-native microservices platform integrating:
 - Infrastructure and application observability
 - AI-powered incident investigation and controlled remediation
 
-### NYC Taxi Demand Forecasting — In Development
+### [NYC Taxi Demand Forecasting](https://github.com/kolade86/nyc-taxi-mlops-sagemaker)
 
 AWS-native MLOps platform designed around SageMaker, AWS Glue, MLflow, Terraform, automated model deployment and monitoring.
 
