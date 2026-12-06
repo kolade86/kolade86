@@ -1,6 +1,6 @@
-# DevOps | MLOps | AI Infrastructure
+# Cloud Engineering & Architecture | DevOps | MLOps | AI Infrastructure
 
-DevOps engineer building secure, automated cloud platforms for software, machine learning and AI workloads, and putting AI into production safely.
+Cloud and DevOps engineer running production AWS infrastructure for a healthcare data platform: serverless ETL with ML scoring, multi-account Terraform, Vault and CI/CD. I design and build secure, automated platforms for software, machine learning and AI workloads, and put AI into production safely.
 
 ## Featured projects
 
@@ -25,15 +25,6 @@ An end-to-end, AWS-native MLOps system that retrains, gates, deploys and monitor
 - **Drift and model-quality monitoring:** detected drift on January data (0.20) while confirming accuracy held, so it tells "the data changed" apart from "the model got worse"
 - Built my own drift monitoring after AWS closed Model Monitor to new customers
 
-## At work
-
-Infrastructure for a healthcare data platform that turns billing files into payment forecasts:
-
-- Event-driven ETL on AWS: SFTP into S3, Lambda processing with ML scoring, RDS PostgreSQL
-- Automated data-quality checks and alerting that caught record drops headline metrics missed
-- End-to-end lineage across 41,000+ files; separation of live and historical data
-- Multi-account Terraform, self-hosted Vault with dynamic credentials, CI that promotes the same image digest from dev to prod
-
 ## Technical expertise
 
 | Domain | Technologies |
@@ -51,4 +42,4 @@ Infrastructure for a healthcare data platform that turns billing files into paym
 
 ---
 
-**Open to MLOps, ML platform and AI infrastructure roles** · [LinkedIn](https://www.linkedin.com/in/ola-odusanya-0653b3291)
+**Open to cloud, MLOps, ML platform and AI infrastructure roles** · [LinkedIn](https://www.linkedin.com/in/ola-odusanya-0653b3291)
