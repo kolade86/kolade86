@@ -16,12 +16,14 @@ A 12-service platform on EKS, built in stages from Terraform to GitOps, with an 
 
 ### [NYC Taxi demand forecasting on SageMaker](https://github.com/kolade86/nyc-taxi-mlops-sagemaker)
 
-An end-to-end, AWS-native MLOps pipeline, fully in Terraform.
+An end-to-end, AWS-native MLOps system that retrains, gates, deploys and monitors itself, with one human approval. Fully in Terraform.
 
-- Glue ETL → SageMaker Pipelines → quality gate → Model Registry → approval-triggered deployment
-- Model Monitor detects drift and alerts by email
-- [Headline result, e.g. "X% lower error than the same-hour-last-week baseline"]
-- [What's automated, e.g. "Retrains and redeploys from new data with one approval"]
+- **9.5% better** than a same-hour-last-week baseline (MAE 4.65 vs 5.14), **identical across 5 runs** in fresh accounts
+- **Continuous training:** a new month of data in S3 retrains the model automatically, through Step Functions, Glue and SageMaker Pipelines
+- **Two quality gates:** must beat the baseline by 5% **and** match the production model (champion-challenger)
+- **Approval deploys:** approving in the Model Registry deploys to a live endpoint in about 3.5 minutes
+- **Drift and model-quality monitoring:** detected drift on January data (0.20) while confirming accuracy held, so it tells "the data changed" apart from "the model got worse"
+- Built my own drift monitoring after AWS closed Model Monitor to new customers
 
 ## At work
 
@@ -39,12 +41,12 @@ Infrastructure for a healthcare data platform that turns billing files into paym
 | Cloud | AWS, GCP |
 | Infrastructure as code | Terraform |
 | Containers | Kubernetes (EKS), Docker, Helm, Kustomize, ECS Fargate |
-| Serverless and event-driven | Lambda, EventBridge, SQS, S3 events, AWS Transfer Family, Serverless Framework |
+| Serverless and event-driven | Lambda, EventBridge, SQS, S3 events, Step Functions, AWS Transfer Family, Serverless Framework |
 | CI/CD and GitOps | GitHub Actions (incl. self-hosted runners), GitLab CI/CD, Argo CD |
 | Observability | Prometheus, Grafana, Alertmanager, CloudWatch, Datadog |
 | Security | HashiCorp Vault, IAM, RBAC, OIDC, AWS Secrets Manager |
-| Data | RDS PostgreSQL, ETL pipelines, data validation |
-| MLOps and AI | SageMaker, MLflow, AI agents, LLM integration, model serving |
+| Data | RDS PostgreSQL, AWS Glue, ETL pipelines, data validation |
+| MLOps and AI | SageMaker Pipelines, Model Registry, MLflow, drift and model-quality monitoring, AI agents, LLM integration |
 | Programming | Python, Bash, FastAPI |
 
 ---
