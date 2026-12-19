@@ -43,11 +43,11 @@ A self-hosted MLOps platform on EKS: versioned data, a training pipeline, qualit
 | Infrastructure as code | Terraform |
 | Containers | Kubernetes (EKS), Docker, Helm, Kustomize, ECS Fargate |
 | Serverless and event-driven | Lambda, EventBridge, SQS, S3 events, Step Functions, AWS Transfer Family, Serverless Framework |
-| CI/CD and GitOps | GitHub Actions (incl. self-hosted runners), GitLab CI/CD, Argo CD |
+| CI/CD and GitOps | GitHub Actions (incl. self-hosted runners), GitLab CI/CD, Argo CD, Argo Rollouts (canary) |
 | Observability | Prometheus, Grafana, Alertmanager, CloudWatch, Datadog |
-| Security | HashiCorp Vault, IAM, RBAC, OIDC, AWS Secrets Manager |
+| Security | HashiCorp Vault, IAM, RBAC, OIDC, AWS Secrets Manager, External Secrets, EKS Pod Identity, Cosign, Trivy, SBOM |
 | Data | RDS PostgreSQL, AWS Glue, ETL pipelines, data validation |
-| MLOps and AI | SageMaker Pipelines, Model Registry, MLflow, drift and model-quality monitoring, AI agents, LLM integration |
+| MLOps and AI | SageMaker Pipelines, Model Registry, MLflow, DVC, Airflow, Evidently, drift and model-quality monitoring, model-aware canary releases, AI agents, LLM integration |
 | Programming | Python, Bash, FastAPI |
 
 ---
