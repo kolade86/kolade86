@@ -28,11 +28,11 @@ An end-to-end, AWS-native MLOps system that retrains, gates, deploys and monitor
 ### [Log anomaly detection on an open-source MLOps platform](https://github.com/kolade86/log-anomaly-mlops-platform)
 A self-hosted MLOps platform on EKS: versioned data, a training pipeline, quality gates, a model registry, canary releases and monitoring, all built from open-source tools.
 
-- Release path on EKS: a one-line pull request pins the model, then an automatic canary checks the new model against the old one on live traffic before it takes over
-- Continuous training: new data retrained the model by itself, and the gate rejected it for too many false alarms (1.87% against a 1% limit)
-- Reproducible: the same model, to every digit, from two fresh AWS accounts and different commits
-- Reliability: a node drained with 0 failed requests; a load test of 7,200 requests with 0 failures, p95 under 185 ms
-- Secure supply chain: signed images with SBOMs, Trivy scans, and models stored without pickle
+- **Release path on EKS:** a one-line pull request pins the model, then an automatic canary checks the new model against the old one on live traffic before it takes over
+- **Continuous training:** new data retrained the model by itself, and the gate **rejected it for too many false alarms** (1.87% against a 1% limit)
+- **Reproducible:** the same model, to every digit, from **two fresh AWS accounts** and different commits
+- **Reliability:** a node drained with **0 failed requests**; a load test of 7,200 requests with 0 failures, p95 under 185 ms
+- **Secure supply chain:** signed images with SBOMs, Trivy scans, and models stored without pickle
 - DVC, Airflow, MLflow, FastAPI, Argo CD, Argo Rollouts, Prometheus, Terraform
 
 ## Technical expertise
